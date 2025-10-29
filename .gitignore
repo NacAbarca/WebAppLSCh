@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Entorno virtual
+venv/
+env/
+
+# Archivos de datos o modelos
+data/
+model.pkl
+
+# Archivos temporales de sistema
+.DS_Store
+*.log
+
+# Configuración local o IDE
+.vscode/
+.idea/

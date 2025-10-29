@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Demo LSCh - Visualizador</title>
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- MediaPipe Holistic & drawing utils via CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/holistic@0.5/holistic.js"></script>
+  <!-- 🟢 Agrega también Drawing Utils -->
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils@0.3/drawing_utils.js"></script>
+
+</head>
+<body>
+  <h1>Visualizador LSCh - Demo</h1>
+  <div id="container">
+    <video id="video" autoplay playsinline></video>
+    <canvas id="output"></canvas>
+  </div>
+
+  <div id="controls">
+    <button id="startRecord">🎬 Grabar (secuencia)</button>
+    <button id="stopRecord">🛑 Detener y guardar</button>
+    <button id="toggleDetect">🔍 Detección simple</button>
+    <p id="status">Listo</p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
