@@ -141,7 +141,7 @@ document.getElementById('toggleDetect').onclick = () => {
   document.getElementById('status').innerText = detectSimple
     ? "🟢 Detección simple: ON"
     : "🔴 Detección simple: OFF";
-    console.log("Detección simple: " + detectSimple)
+    console.log("Detección simple:" + detectSimple)
 };
 
 // === Inicialización ===
